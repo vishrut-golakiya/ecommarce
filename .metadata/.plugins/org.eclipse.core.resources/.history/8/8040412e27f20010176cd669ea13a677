@@ -1,0 +1,21 @@
+package demo;
+
+public class Search {
+	public static void main(String[] args) {
+		int[] p= {7,1,5,3,6,4};
+		System.out.println(max(p));
+	}
+	public static int max(int[] p) {
+		int max=0;
+		for(int i=0; i<p.length-1; i++) {
+			
+			for(int j=i+1; j<p.length; j++) {
+				if(p[i]<p[j] && (p[j]-p[i])>max) {
+					max= p[j]-p[i];
+				}
+			}
+		}
+		return max;
+	}
+
+}

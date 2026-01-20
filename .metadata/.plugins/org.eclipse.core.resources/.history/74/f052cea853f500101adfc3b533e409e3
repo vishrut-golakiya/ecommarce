@@ -1,0 +1,49 @@
+package j18;
+
+public class CommonPrefix {
+	public String longestCommonPrefix(String[] strs) {
+	
+		String result = strs[0];
+
+        for (int i = 1; i < strs.length; i++) {
+            while (!strs[i].startsWith(result)) {
+            	result = result.substring(0, result.length() - 1);
+                if (result.isEmpty()) return "";
+            }
+        }
+     
+		return result;
+	}
+	
+	 public int removeDuplicates(int[] nums) {
+		 int result=1;
+	        for(int i =1; i<nums.length; i++) {
+	        	if(nums[i]!=nums[i-1]) {
+	        		nums[result]= nums[i];
+	        		result++;
+	        	}
+	        	
+	        }
+	        return result;
+	    } 
+	 
+	 public int removeElement(int[] nums, int val) {
+		 int result=0;
+		 for(int i=0; i<nums.length; i++) {
+			 if(nums[i]!=val) {
+				 nums[result]=nums[i];
+				 result++;
+			 }
+			 
+		 }
+		 return result;
+	    }
+	 
+	 public int strStr(String haystack, String needle) {
+		 int result=0;
+		 
+			 
+		 
+		 return result;
+	    }
+}

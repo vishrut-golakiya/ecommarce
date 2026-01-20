@@ -1,0 +1,54 @@
+package demo;
+
+import java.util.Arrays;
+import java.util.Scanner;
+
+public class First {
+
+	public static void main(String[] args) {
+		
+		System.out.println(myAtoi("-14124fdsf"));
+	
+	
+	}
+	
+
+	
+	public static int myAtoi(String s) {
+	    char[] a = s.toCharArray();
+	    int i = 0;
+	    int n = a.length;
+
+	    int num = 0;    
+	    int sign = 1;
+
+
+	    while (i < n && a[i] == ' ') {
+	        i++;
+	    }
+
+	 
+	    if (i < n && (a[i] == '+' || a[i] == '-')) {
+	        sign = (a[i] == '-') ? -1 : 1;
+	        i++;
+	    }
+
+	    while (i < n && a[i] >= '0' && a[i] <= '9') {
+	        num = num * 10 + (a[i] - '0');
+
+	    
+	        if (sign == 1 ) {
+	            return num*1;
+	        }
+	        if (sign == -1 ) {
+	            return -num;
+	        }
+
+	        i++;
+	    }
+
+	    return (int)(sign * num);
+	}
+
+
+}
